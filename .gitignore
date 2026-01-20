@@ -1,0 +1,4 @@
+mnist.npz
+data/
+--pycache--/
+.ipynb_checkppoints/
